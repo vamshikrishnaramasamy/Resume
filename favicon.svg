@@ -1,5 +1,1 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
-  <rect width="64" height="64" rx="10" fill="#11100e"/>
-  <text x="14" y="45" font-family="Archivo, Arial, sans-serif" font-weight="800" font-size="30" letter-spacing="-2" fill="#f2f0e9">VR</text>
-  <text x="48" y="45" font-family="Archivo, Arial, sans-serif" font-weight="800" font-size="17" text-anchor="middle" fill="#ff4f00">/26</text>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 54 36"><path fill="#ff602b" d="M0 3h9l6 21L26 3h9L18 34H9zm36 0h8q16 0 6 17l-6 3 6 11H39l-6-16h7q6 0 5-7H32zM20 34l10-18 4 10-4 8z"/></svg>

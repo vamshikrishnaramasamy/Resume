@@ -1,0 +1,9 @@
+{
+  "name": "vamshi-portfolio",
+  "private": true,
+  "scripts": {
+    "build": "esbuild src/scenes.js --bundle --minify --legal-comments=inline --outfile=scenes.js"
+  },
+  "dependencies": { "three": "0.180.0" },
+  "devDependencies": { "esbuild": "0.25.11" }
+}
